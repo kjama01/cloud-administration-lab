@@ -1,2 +1,3 @@
-# cloud-administration-lab
-Hands-on cloud administration lab focused on Microsoft Entra ID, Intune, Azure and Google Workspace.
+### [Cloud Administration Lab](https://github.com/kjama01/cloud-administration-lab)
+
+**Status:** In Progress
